@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact & Location</title>
+    <style>
+        body{
+            
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('download (6).jpeg') no-repeat center center fixed;
+            background-size: cover;
+        }
+        .contact-section {
+            margin: 40px auto;
+            max-width: 1000px;
+            text-align: center;
+            padding: 24px;
+            
+         
+        }
+        h2 { color: #333; }
+        
+        .map {  max-width: 100%;
+             height: 450px; 
+             border: 1px solid #ccc;
+         border-radius: 8px;
+        margin: 20px auto;
+        
+    display:block;}
+    </style>
+</head>
+<body>
+        <nav style="position: absolute;
+        top: 0;
+        right: 0;
+        background: rgba(0,0,0,0.5);
+        padding: 10px 30px;
+        text-align: right;
+        border-bottom-left-radius: 15px;
+        ">
+        <a href="index.html" style="color:#d84646; text-shadow:2px 2px 8px #000; margin: 0 15px;">Home</a>
+        <a href="about.html" style="color:#d84646; text-shadow:2px 2px 8px #000; margin: 0 15px;">About Us</a>
+        <a href="products.html" style="color:#d84646; text-shadow:2px 2px 8px #000; margin: 0 15px;">Products</a>
+        <a href="contact.html" style="color:#d84646; text-shadow:2px 2px 8px #000; margin: 0 15px;">Contact Us</a>
+    </nav>
+    <div class="contact-section">
+        <h2>Contact Us</h2>
+        <div class="info">
+            <p><strong>Email:</strong> vebastian7@gmail.com</p>
+            <p><strong>Phone:</strong> 010287620</p>
+        </div>
+        <h2>Our Location</h2>
+        <div class="info">
+            <p>Rasumal house shop 2f9, Tom mbaya street, Nairobi kenya</p>
+        </div>
+        <a href="shop.html" style="
+            display:inline-block;
+            background:#007bff;
+            color:#fff;
+            padding:10px 20px;
+            border-radius:5px;
+            text-decoration:none;
+            margin-bottom:20px;
+            font-weight:bold;
+        ">Shop Now</a>
+        <iframe 
+            class="map"
+            src="https://www.google.com/maps?q=123+Rasumal+Iom mboya Street,+nairobi,+kenya&output=embed"
+            width="100%"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            
+            loading="lazy">
+        </iframe>
+    </div>
+</body>
+</html>
